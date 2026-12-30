@@ -25,7 +25,6 @@ Zero-dependency toolkit (`bash` + Python 3 stdlib) for running **Claude Code** o
 │   └── remote-linux-checklist.md  # 远端 Linux 常驻开发与 git worktree 并行实战清单
 ├── tests/
 │   └── test_toolkit.py            # Python 标准库单元测试
-├── .github/workflows/ci.yml       # 自动校验 bash 语法与单元测试
 └── LICENSE                        # MIT License
 ```
 
